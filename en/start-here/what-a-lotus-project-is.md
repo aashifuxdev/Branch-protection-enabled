@@ -17,7 +17,9 @@ display:
 
 Document360 has two product types. This project is the Git-backed one.
 
-| | <span data-variable="productType">{{variable.productType}}</span> | <span data-variable="siblingType">{{variable.siblingType}}</span> |
+made changes
+
+|  | <span data-variable="productType">{{variable.productType}}</span> | <span data-variable="siblingType">{{variable.siblingType}}</span> |
 | :--- | :--- | :--- |
 | Source of truth | A Git repository | Document360 |
 | An article is | A Markdown file | A record in Document360 |
