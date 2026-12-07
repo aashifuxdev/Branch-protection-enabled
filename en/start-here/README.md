@@ -24,6 +24,8 @@ file you can read. A change becomes visible to readers when it reaches the branc
 
 <div contenteditable="false" translate="no" data-snippet="deleteMe" class="fr-deletable" id="blocksnippet">{{snippet.deleteMe}}</div>
 
+![](../../assets/Images/web-editor.webp)
+
 [d360]: # 'heading id="the-three-pages-here"'
 
 ## The three pages here
